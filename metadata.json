@@ -1,0 +1,6 @@
+{
+  "name": "FieldCheck",
+  "description": "Home inspection app for documenting property defects, capturing photos, and generating professional PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

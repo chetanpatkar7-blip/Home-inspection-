@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">FieldCheck</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspections">Inspections</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_profile">Inspector</string>
+    <string name="nav_back">Navigate back</string>
+
+    <!-- Home -->
+    <string name="home_title">Inspections</string>
+    <string name="home_subtitle">Stored locally on this device</string>
+    <string name="home_new_inspection">New Inspection</string>
+    <string name="home_search_hint">Search address, client, or report #</string>
+    <string name="home_empty_title">No inspections yet</string>
+    <string name="home_empty_body">Start your first property walkthrough to log defects, annotate photos, and export a formatted PDF report.</string>
+    <string name="home_empty_illustration_desc">Architectural blueprint and inspection pencil illustration</string>
+    <string name="home_stat_active">Active</string>
+    <string name="home_stat_defects">Defects</string>
+    <string name="home_stat_completed">Completed</string>
+    <string name="filter_all">All</string>
+    <string name="filter_in_progress">In Progress</string>
+    <string name="filter_completed">Completed</string>
+
+    <!-- Inspection Detail -->
+    <string name="detail_generate_pdf">Generate PDF</string>
+    <string name="detail_add_defect">Add Finding</string>
+    <string name="detail_edit_property">Edit details</string>
+    <string name="detail_mark_complete">Mark Complete</string>
+    <string name="detail_reopen">Reopen</string>
+    <string name="detail_delete_inspection">Delete Inspection</string>
+    <string name="detail_no_defects_title">No findings logged</string>
+    <string name="detail_no_defects_body">Tap Add Finding to document defects, safety issues, or satisfactory checks with photos.</string>
+    <string name="detail_cover_photo_desc">Property exterior cover photo</string>
+
+    <!-- Defect Editor -->
+    <string name="defect_new_title">New Finding</string>
+    <string name="defect_edit_title">Edit Finding</string>
+    <string name="defect_save">Save Finding</string>
+    <string name="defect_delete">Delete Finding</string>
+    <string name="defect_take_photo">Camera</string>
+    <string name="defect_pick_photo">Gallery</string>
+    <string name="defect_annotate">Annotate</string>
+    <string name="defect_camera_denied">Camera permission is needed to take inspection photos. You can also attach photos from your gallery.</string>
+
+    <!-- PDF Preview -->
+    <string name="pdf_title">Report Preview</string>
+    <string name="pdf_share">Share PDF</string>
+    <string name="pdf_open_external">Open PDF</string>
+    <string name="pdf_regenerate">Rebuild</string>
+    <string name="pdf_generating">Rendering PDF report…</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Inspector Profile</string>
+    <string name="profile_save">Save Profile</string>
+    <string name="profile_header_note">Stored locally on your device. Appears on the cover sheet and certification block of generated PDF reports.</string>
+
+    <!-- Reports tab -->
+    <string name="reports_title">PDF Reports</string>
+    <string name="reports_empty_title">No reports generated yet</string>
+    <string name="reports_empty_body">Open any inspection and tap Generate PDF to build and share a client-ready inspection report.</string>
+</resources>
